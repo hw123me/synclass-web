@@ -204,4 +204,42 @@
       }
     });
   });
+
+  // 5. عارض تكبير لقطات التطبيق (Lightbox)
+  const lightbox = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const lbTitle = document.getElementById("lbTitle");
+  const lbDesc = document.getElementById("lbDesc");
+  const lbClose = document.getElementById("lbClose");
+  const screenshotCards = document.querySelectorAll(".screenshot-card");
+
+  if (lightbox && lbImg && lbTitle && lbDesc && lbClose) {
+    const closeLightbox = () => {
+      lightbox.hidden = true;
+      document.body.style.overflow = "";
+    };
+
+    screenshotCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        lbImg.src = card.dataset.src || "";
+        lbImg.alt = card.dataset.title || "";
+        lbTitle.textContent = card.dataset.title || "";
+        lbDesc.textContent = card.dataset.desc || "";
+        lightbox.hidden = false;
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    lbClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !lightbox.hidden) {
+        closeLightbox();
+      }
+    });
+  }
 })();
