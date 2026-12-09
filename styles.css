@@ -1330,6 +1330,98 @@ a {
 .contact-label {
   font-size: 0.86rem;
   color: rgba(255, 255, 255, 0.74);
+  margin-bottom: 8px;
+}
+
+.contact-body {
+  min-width: 0;
+}
+
+.contact-wa-btn {
+  display: inline-flex;
+}
+
+/* ==========================================================================
+   صفحة سياسة الخصوصية
+   ========================================================================== */
+.privacy-hero {
+  background: linear-gradient(155deg, var(--primary-deep) 0%, var(--primary) 100%);
+  color: #FFFFFF;
+  padding: 56px 0 48px;
+  text-align: center;
+}
+
+.privacy-hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+}
+
+.privacy-hero p {
+  margin: 0 auto 12px;
+  max-width: 640px;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.privacy-meta {
+  font-size: 0.88rem;
+  color: var(--accent-glow);
+  font-weight: 700;
+}
+
+.privacy-container {
+  max-width: 880px;
+  display: grid;
+  gap: 20px;
+}
+
+.privacy-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.privacy-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.privacy-card p {
+  margin: 0 0 10px;
+  color: var(--text-secondary);
+}
+
+.privacy-card p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-card ul {
+  margin: 0;
+  padding-inline-start: 20px;
+  color: var(--text-secondary);
+  display: grid;
+  gap: 8px;
+}
+
+.privacy-card code {
+  background: var(--surface-variant);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  padding: 1px 7px;
+  border-radius: 6px;
+  font-size: 0.88em;
+  font-weight: 700;
+}
+
+.privacy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
 }
 
 .contact-number {
