@@ -1455,6 +1455,9 @@ a {
   color: #FFFFFF;
   border: 1px solid rgba(255, 255, 255, 0.2);
   cursor: pointer;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -1470,6 +1473,9 @@ a {
   border-radius: var(--radius-lg);
   padding: 28px;
   box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .whatsapp-builder h3 {
@@ -1482,18 +1488,21 @@ a {
 .wa-form {
   display: grid;
   gap: 16px;
+  min-width: 0;
 }
 
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
+  min-width: 0;
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  min-width: 0;
 }
 
 .form-group label {
@@ -1505,6 +1514,9 @@ a {
 .form-group input,
 .form-group select,
 .form-group textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   font-family: inherit;
   font-size: 0.94rem;
   padding: 10px 12px;
@@ -1513,6 +1525,11 @@ a {
   background: var(--bg);
   color: var(--text-primary);
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-group select {
+  text-overflow: ellipsis;
+  overflow: hidden;
 }
 
 .form-group input:focus,
@@ -1531,8 +1548,10 @@ a {
 
 .preview-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
 }
 
 .copy-btn {
@@ -1729,6 +1748,18 @@ a {
 
   .contact-number {
     font-size: 1.08rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-size: 16px;
+  }
+
+  .wa-form .btn-whatsapp {
+    white-space: normal;
+    line-height: 1.45;
+    padding: 12px 16px;
   }
 
   .floating-wa {
