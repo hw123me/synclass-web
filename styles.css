@@ -2,33 +2,33 @@
    Synclass (سينكلاس) — لوحة الألوان المستوحاة من أيقونة التطبيق وملف synclass_colors.dart
    ========================================================================== */
 :root {
-  --primary: #1B365D;
-  --primary-light: #2C4D7E;
-  --primary-dark: #10223C;
-  --primary-deep: #0B182B;
+  --primary: #1b365d;
+  --primary-light: #2c4d7e;
+  --primary-dark: #10223c;
+  --primary-deep: #0b182b;
 
-  --accent: #00A896;
-  --accent-light: #33BFA9;
-  --accent-glow: #38E4C0;
-  --accent-dark: #007F72;
+  --accent: #00a896;
+  --accent-light: #33bfa9;
+  --accent-glow: #38e4c0;
+  --accent-dark: #007f72;
 
-  --bg: #F8FAFC;
-  --surface: #FFFFFF;
-  --surface-variant: #F1F5F9;
-  --border: #E2E8F0;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-variant: #f1f5f9;
+  --border: #e2e8f0;
 
-  --text-primary: #0F172A;
+  --text-primary: #0f172a;
   --text-secondary: #475569;
-  --text-muted: #94A3B8;
+  --text-muted: #94a3b8;
 
-  --whatsapp: #25D366;
-  --whatsapp-dark: #16A34A;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #16a34a;
 
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
   --shadow-sm: 0 2px 10px rgba(16, 34, 60, 0.06);
-  --shadow-md: 0 12px 32px rgba(16, 34, 60, 0.10);
+  --shadow-md: 0 12px 32px rgba(16, 34, 60, 0.1);
   --shadow-lg: 0 24px 48px rgba(11, 24, 43, 0.22);
 }
 
@@ -45,7 +45,13 @@ html {
 
 body {
   margin: 0;
-  font-family: "Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  font-family:
+    "Cairo",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Tahoma,
+    sans-serif;
   background-color: var(--bg);
   color: var(--text-primary);
   line-height: 1.75;
@@ -92,7 +98,11 @@ a {
   border-radius: 12px;
   border: 1.5px solid transparent;
   cursor: pointer;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease;
   text-align: center;
 }
 
@@ -116,18 +126,18 @@ a {
 
 .btn-accent {
   background: linear-gradient(135deg, var(--accent), var(--accent-light));
-  color: #FFFFFF;
-  box-shadow: 0 8px 20px rgba(0, 168, 150, 0.30);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 168, 150, 0.3);
 }
 
 .btn-accent:hover {
   background: linear-gradient(135deg, var(--accent-dark), var(--accent));
-  box-shadow: 0 12px 24px rgba(0, 168, 150, 0.40);
+  box-shadow: 0 12px 24px rgba(0, 168, 150, 0.4);
 }
 
 .btn-outline-light {
   background: rgba(255, 255, 255, 0.08);
-  color: #FFFFFF;
+  color: #ffffff;
   border-color: rgba(255, 255, 255, 0.28);
   backdrop-filter: blur(8px);
 }
@@ -145,12 +155,12 @@ a {
 
 .btn-outline-primary:hover {
   background: var(--primary);
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .btn-whatsapp {
   background: linear-gradient(135deg, var(--whatsapp-dark), var(--whatsapp));
-  color: #FFFFFF;
+  color: #ffffff;
   box-shadow: 0 10px 24px rgba(37, 211, 102, 0.28);
 }
 
@@ -168,7 +178,7 @@ a {
   background: rgba(16, 34, 60, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .header-inner {
@@ -231,7 +241,9 @@ a {
   padding: 7px 11px;
   border-radius: 9px;
   white-space: nowrap;
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease;
 }
 
 .main-nav a:hover {
@@ -253,29 +265,37 @@ a {
 .btn-examix {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 13px;
+  gap: 8px;
+  padding: 8px 15px;
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.1);
+  background: linear-gradient(135deg, #00a896, #0ea5a4);
   border: 1px solid rgba(56, 228, 192, 0.45);
   color: #ffffff;
   font-weight: 700;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   white-space: nowrap;
-  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+  box-shadow: 0 6px 16px rgba(0, 168, 150, 0.28);
+  transition: background-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
 }
 
 .btn-examix:hover {
-  background: rgba(56, 228, 192, 0.2);
-  border-color: var(--accent-glow);
+  box-shadow: 0 10px 22px rgba(0, 168, 150, 0.42);
   transform: translateY(-1px);
 }
 
 .btn-examix img {
-  width: 18px;
-  height: 18px;
-  border-radius: 5px;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
   object-fit: cover;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1240px) {
+  .main-nav a {
+    padding: 6px 8px;
+    font-size: 0.85rem;
+  }
 }
 
 .menu-toggle {
@@ -290,7 +310,9 @@ a {
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 10px;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .menu-toggle:hover {
@@ -301,9 +323,11 @@ a {
 .menu-toggle span {
   display: block;
   height: 2px;
-  background: #FFFFFF;
+  background: #ffffff;
   border-radius: 2px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
 .menu-toggle[aria-expanded="true"] span:nth-child(1) {
@@ -339,7 +363,9 @@ a {
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.05);
   color: rgba(255, 255, 255, 0.92);
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .mobile-nav a:hover {
@@ -352,7 +378,7 @@ a {
   margin-top: 4px;
   text-align: center;
   background: linear-gradient(135deg, var(--accent), var(--accent-light));
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 /* ==========================================================================
@@ -361,10 +387,24 @@ a {
 .hero {
   position: relative;
   overflow: hidden;
-  background: radial-gradient(circle at 18% 20%, rgba(0, 168, 150, 0.24), transparent 46%),
-              radial-gradient(circle at 82% 75%, rgba(56, 228, 192, 0.16), transparent 44%),
-              linear-gradient(155deg, var(--primary-deep) 0%, var(--primary) 58%, var(--primary-light) 100%);
-  color: #FFFFFF;
+  background:
+    radial-gradient(
+      circle at 18% 20%,
+      rgba(0, 168, 150, 0.24),
+      transparent 46%
+    ),
+    radial-gradient(
+      circle at 82% 75%,
+      rgba(56, 228, 192, 0.16),
+      transparent 44%
+    ),
+    linear-gradient(
+      155deg,
+      var(--primary-deep) 0%,
+      var(--primary) 58%,
+      var(--primary-light) 100%
+    );
+  color: #ffffff;
   padding: 72px 0 84px;
 }
 
@@ -489,7 +529,11 @@ a {
   transform: translateX(-50%);
   width: 160px;
   height: 160px;
-  background: radial-gradient(circle, rgba(56, 228, 192, 0.35), transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(56, 228, 192, 0.35),
+    transparent 70%
+  );
   filter: blur(18px);
   pointer-events: none;
 }
@@ -604,7 +648,10 @@ a {
   background: var(--bg);
   color: var(--primary-dark);
   box-shadow: var(--shadow-sm);
-  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
 }
 
 .store-btn:hover {
@@ -614,7 +661,7 @@ a {
 }
 
 .store-btn-windows .store-icon {
-  color: #0078D4;
+  color: #0078d4;
 }
 
 .store-btn-chrome .store-icon {
@@ -664,7 +711,7 @@ a {
   margin-top: 14px;
   padding: 10px 14px;
   border-radius: 10px;
-  background: rgba(0, 168, 150, 0.10);
+  background: rgba(0, 168, 150, 0.1);
   border: 1px solid rgba(0, 168, 150, 0.35);
   color: var(--primary-dark);
   font-size: 0.9rem;
@@ -732,7 +779,10 @@ a {
   border-radius: var(--radius-md);
   padding: 26px 24px;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .feature-card:hover {
@@ -745,7 +795,11 @@ a {
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(27, 54, 93, 0.08), rgba(0, 168, 150, 0.16));
+  background: linear-gradient(
+    135deg,
+    rgba(27, 54, 93, 0.08),
+    rgba(0, 168, 150, 0.16)
+  );
   display: flex;
   align-items: center;
   justify-content: center;
@@ -793,7 +847,10 @@ a {
   display: flex;
   flex-direction: column;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
   min-width: 0;
 }
 
@@ -836,7 +893,7 @@ a {
   bottom: 12px;
   left: 12px;
   background: rgba(16, 34, 60, 0.85);
-  color: #FFFFFF;
+  color: #ffffff;
   font-size: 0.78rem;
   font-weight: 700;
   padding: 4px 12px;
@@ -904,7 +961,7 @@ a {
   border-radius: 50%;
   border: 0;
   background: rgba(16, 34, 60, 0.88);
-  color: #FFFFFF;
+  color: #ffffff;
   font-size: 1.1rem;
   font-weight: 700;
   cursor: pointer;
@@ -965,7 +1022,9 @@ a {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 18px 20px;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .guide-step:hover {
@@ -978,7 +1037,7 @@ a {
   height: 34px;
   border-radius: 10px;
   background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: #FFFFFF;
+  color: #ffffff;
   font-weight: 800;
   font-size: 1rem;
   display: inline-flex;
@@ -1068,7 +1127,7 @@ a {
 .part-badge {
   display: inline-block;
   background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: #FFFFFF;
+  color: #ffffff;
   font-size: 0.82rem;
   font-weight: 800;
   padding: 4px 14px;
@@ -1108,7 +1167,7 @@ a {
 .plan-featured {
   border-color: var(--accent);
   box-shadow: 0 18px 40px rgba(0, 168, 150, 0.15);
-  background: linear-gradient(180deg, #FFFFFF 0%, #F4FFFC 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f4fffc 100%);
 }
 
 .popular-ribbon {
@@ -1116,7 +1175,7 @@ a {
   top: -14px;
   left: 24px;
   background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: #FFFFFF;
+  color: #ffffff;
   font-size: 0.82rem;
   font-weight: 800;
   padding: 5px 16px;
@@ -1232,7 +1291,9 @@ a {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   overflow: hidden;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .faq-item.is-open {
@@ -1269,13 +1330,16 @@ a {
   font-size: 1.25rem;
   font-weight: 700;
   flex-shrink: 0;
-  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 .faq-item.is-open .faq-icon {
   transform: rotate(45deg);
   background: var(--accent);
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .faq-answer {
@@ -1310,8 +1374,12 @@ a {
    قسم الدعم الفني وقالب الواتساب
    ========================================================================== */
 .section-support {
-  background: linear-gradient(155deg, var(--primary-deep) 0%, var(--primary) 100%);
-  color: #FFFFFF;
+  background: linear-gradient(
+    155deg,
+    var(--primary-deep) 0%,
+    var(--primary) 100%
+  );
+  color: #ffffff;
   overflow-x: hidden;
 }
 
@@ -1374,8 +1442,12 @@ a {
    صفحة سياسة الخصوصية
    ========================================================================== */
 .privacy-hero {
-  background: linear-gradient(155deg, var(--primary-deep) 0%, var(--primary) 100%);
-  color: #FFFFFF;
+  background: linear-gradient(
+    155deg,
+    var(--primary-deep) 0%,
+    var(--primary) 100%
+  );
+  color: #ffffff;
   padding: 56px 0 48px;
   text-align: center;
 }
@@ -1481,13 +1553,15 @@ a {
   padding: 8px 14px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
-  color: #FFFFFF;
+  color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.2);
   cursor: pointer;
   max-width: 100%;
   white-space: normal;
   text-align: center;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .chip-btn:hover,
@@ -1557,7 +1631,9 @@ a {
   border: 1.5px solid var(--border);
   background: var(--bg);
   color: var(--text-primary);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
 }
 
 .form-group select {
@@ -1654,12 +1730,14 @@ a {
   height: 56px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--whatsapp-dark), var(--whatsapp));
-  color: #FFFFFF;
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
   box-shadow: 0 12px 28px rgba(22, 163, 74, 0.38);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .floating-wa:hover {
