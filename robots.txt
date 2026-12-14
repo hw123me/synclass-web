@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://synclass.examixapp.com/sitemap.xml
