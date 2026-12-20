@@ -75,7 +75,9 @@
     const lines = ["السلام عليكم ورحمة الله وبركاته،", "تواصل بخصوص تطبيق Synclass (سينكلاس):"];
 
     if (type === "annual") {
-      lines.push("• نوع الطلب: اشتراك سنوي — عرض الإطلاق (50 ريال / سنة دراسية)");
+      lines.push("• نوع الطلب: اشتراك سنوي للمدرسة (120 ريال / سنة دراسية)");
+    } else if (type === "complex") {
+      lines.push("• نوع الطلب: باقة المجمعات والمدارس الكبيرة (190 ريال / سنة دراسية)");
     } else if (type === "support") {
       lines.push("• نوع الطلب: دعم فني ومساعدة تقنية");
     } else {
@@ -88,7 +90,7 @@
 
     if (deviceId) {
       lines.push(`• رمز الجهاز: ${deviceId}`);
-    } else if (type === "annual") {
+    } else if (type === "annual" || type === "complex") {
       lines.push("• رمز الجهاز: [أرفق رمز الجهاز من نافذة الاشتراك]");
     }
 
@@ -96,7 +98,7 @@
       lines.push(`• التفاصيل: ${notes}`);
     }
 
-    if (type === "annual") {
+    if (type === "annual" || type === "complex") {
       lines.push("أرجو تزويدي ببيانات السداد ومفتاح التفعيل.");
     } else if (type === "support") {
       lines.push("أرجو مساعدتي في حل المشكلة الموضحة أعلاه.");
