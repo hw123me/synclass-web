@@ -625,11 +625,11 @@
           </div>
 
           <div class="madrasati-blocks">
-            <!-- أولاً: إسنادات المعلمين -->
+            <!-- بداية الفصل الدراسي: من الرئيسية مباشرة -->
             <div class="madrasati-card">
               <div class="madrasati-card-head">
-                <span class="part-badge">المرحلة الأولى</span>
-                <h3>استيراد إسنادات المعلمين في منصة مدرستي</h3>
+                <span class="part-badge">بداية الفصل الدراسي</span>
+                <h3>الإسناد وتعبئة الجداول تلقائياً من الرئيسية</h3>
               </div>
 
               <div class="guide-grid">
@@ -637,11 +637,12 @@
                   <li class="guide-step">
                     <span class="step-num">1</span>
                     <div class="step-body">
-                      <h3>الانتقال إلى إدارة بيانات المعلمين</h3>
+                      <h3>فتح الرئيسية واختيار ملف JSON</h3>
                       <p>
-                        من <strong>الرئيسية</strong> في منصة مدرستي، اختر
-                        <strong>منسوبي المدرسة</strong> ←
-                        <strong>إدارة بيانات المعلمين</strong>.
+                        افتح الصفحة <strong>الرئيسية</strong> في منصة مدرستي،
+                        ثم افتح إضافة <strong>Synclass Bridge</strong> واختر
+                        ملف <code dir="ltr">madrasati_export.json</code> المصدّر
+                        من <strong>الجدول التفاعلي</strong>.
                       </p>
                     </div>
                   </li>
@@ -649,12 +650,13 @@
                   <li class="guide-step">
                     <span class="step-num">2</span>
                     <div class="step-body">
-                      <h3>فتح الإضافة واختيار ملف JSON</h3>
+                      <h3>أولاً: إسناد المعلمين</h3>
                       <p>
-                        افتح إضافة <strong>Synclass Bridge</strong> وتأكد من
-                        اختيار تبويب <strong>منصة مدرستي (تعبئة)</strong>، ثم
-                        اختر ملف <strong>JSON</strong> المصدّر من
-                        <strong>الجدول التفاعلي</strong> للتطبيق.
+                        من <strong>نطاق التعبئة</strong> اختر
+                        <strong>إسناد جماعي لكل المعلمين</strong>، وأزل خيار
+                        <strong>«وضع التجربة»</strong> ثم اضغط
+                        <strong>بدء التعبئة التلقائية</strong> (ستنتقل الإضافة
+                        تلقائياً وتسند جميع المواد).
                       </p>
                     </div>
                   </li>
@@ -662,13 +664,13 @@
                   <li class="guide-step">
                     <span class="step-num">3</span>
                     <div class="step-body">
-                      <h3>تحديد الإسناد الجماعي وبدء التعبئة</h3>
+                      <h3>ثانياً: تعبئة جداول كل الفصول</h3>
                       <p>
-                        من <strong>نطاق التعبئة</strong> اختر
-                        <strong
-                          >إسناد جماعي لكل المعلمين (من قائمة المعلمين)</strong
-                        >، ثم <strong>أزل خيار «وضع التجربة»</strong> وانقر على
-                        زر <strong>بدء التعبئة التلقائية</strong>.
+                        بعد انتهاء الإسناد، اختر من
+                        <strong>نطاق التعبئة</strong> خيار
+                        <strong>تعبئة جماعية للجدول (كل الفصول)</strong>، واضغط
+                        <strong>بدء التعبئة التلقائية</strong> لإكمال وحفظ
+                        جداول جميع الفصول.
                       </p>
                     </div>
                   </li>
@@ -676,25 +678,24 @@
 
                 <figure class="guide-figure">
                   <img
-                    src="assets/madrasati_assignments_guide.png"
-                    alt="توضيح استيراد إسنادات المعلمين في منصة مدرستي عبر إضافة Synclass Bridge"
+                    src="assets/madrasati_home_guide.png"
+                    alt="توضيح تشغيل إضافة Synclass Bridge مباشرة من الصفحة الرئيسية لمنصة مدرستي"
                     loading="lazy"
                   />
                   <figcaption>
-                    توضيح: اختيار <strong>إسناد جماعي لكل المعلمين</strong> من
-                    شاشة إدارة بيانات المعلمين، وإزالة خيار
-                    <strong>وضع التجربة</strong> قبل النقر على
-                    <strong>بدء التعبئة التلقائية</strong>.
+                    توضيح: تشغيل الإضافة مباشرة من <strong>الرئيسية</strong> في
+                    مدرستي، مع اختيار نطاق التعبئة وإزالة خيار
+                    <strong>وضع التجربة</strong>.
                   </figcaption>
                 </figure>
               </div>
             </div>
 
-            <!-- ثانياً: جداول الفصول -->
+            <!-- ثانياً: التحديث التفاضلي (Delta Sync) -->
             <div class="madrasati-card">
               <div class="madrasati-card-head">
-                <span class="part-badge">المرحلة الثانية</span>
-                <h3>استيراد جداول الفصول في منصة مدرستي</h3>
+                <span class="part-badge">أثناء الفصل الدراسي</span>
+                <h3>التحديث التفاضلي للجدول (التغييرات فقط — Delta Sync)</h3>
               </div>
 
               <div class="guide-grid">
@@ -702,11 +703,12 @@
                   <li class="guide-step">
                     <span class="step-num">1</span>
                     <div class="step-body">
-                      <h3>الانتقال إلى الفصول المدرسية</h3>
+                      <h3>تصدير ملف JSON بعد التعديل</h3>
                       <p>
-                        من <strong>الرئيسية</strong> في منصة مدرستي، اختر
-                        <strong>الجداول والفصول</strong> ←
-                        <strong>الفصول المدرسية</strong>.
+                        عند تعديل حصة أو حصتين في <strong>Synclass</strong>،
+                        صدّر ملف <strong>JSON</strong> لمدرستي واختره في
+                        إضافة <strong>Synclass Bridge</strong> لتعرض لك عدد
+                        الحصص والفصول المتغيرة فقط.
                       </p>
                     </div>
                   </li>
@@ -714,11 +716,13 @@
                   <li class="guide-step">
                     <span class="step-num">2</span>
                     <div class="step-body">
-                      <h3>فتح الإضافة واختيار ملف JSON</h3>
+                      <h3>اختيار التحديث التفاضلي</h3>
                       <p>
-                        افتح إضافة <strong>Synclass Bridge</strong> واختر ملف
-                        <strong>JSON</strong> المصدّر من
-                        <strong>الجدول التفاعلي</strong> للتطبيق.
+                        من <strong>نطاق التعبئة</strong> اختر
+                        <strong>تحديث تفاضلي للجدول (التغييرات فقط)</strong>،
+                        ثم <strong>أزل خيار «وضع التجربة»</strong> واضغط
+                        <strong>بدء التعبئة التلقائية</strong> من الرئيسية أو من
+                        قائمة الفصول.
                       </p>
                     </div>
                   </li>
@@ -726,12 +730,10 @@
                   <li class="guide-step">
                     <span class="step-num">3</span>
                     <div class="step-body">
-                      <h3>تحديد تعبئة كل الفصول وبدء التعبئة</h3>
+                      <h3>رفع التغييرات فقط دون إعادة تعبئة الجدول</h3>
                       <p>
-                        في <strong>نطاق التعبئة</strong> اختر
-                        <strong>تعبئة جماعية للجدول (كل الفصول)</strong>، ثم
-                        <strong>أزل خيار «وضع التجربة»</strong> وانقر على زر
-                        <strong>بدء التعبئة التلقائية</strong>.
+                        تتخطى الإضافة الفصول والحصص المطابقة تلقائياً وتحدّث
+                        وتحفظ الحصص المعدّلة فقط خلال ثوانٍ.
                       </p>
                     </div>
                   </li>
@@ -739,16 +741,15 @@
 
                 <figure class="guide-figure">
                   <img
-                    src="assets/madrasati_timetable_guide.png"
-                    alt="توضيح استيراد جداول الفصول في منصة مدرستي عبر إضافة Synclass Bridge"
+                    src="assets/madrasati_delta_guide.png"
+                    alt="توضيح اختيار التحديث التفاضلي للجدول (التغييرات فقط) في إضافة Synclass Bridge"
                     loading="lazy"
                   />
                   <figcaption>
                     توضيح: اختيار
-                    <strong>تعبئة جماعية للجدول (كل الفصول)</strong> من شاشة
-                    الفصول المدرسية، وإزالة خيار
-                    <strong>وضع التجربة</strong> قبل النقر على
-                    <strong>بدء التعبئة التلقائية</strong>.
+                    <strong>تحديث تفاضلي للجدول (التغييرات فقط)</strong> بعد
+                    تحميل <code dir="ltr">madrasati_export.json</code> لرفع
+                    الحصص المعدّلة فقط.
                   </figcaption>
                 </figure>
               </div>
@@ -836,8 +837,8 @@
 
               <ul class="plan-features">
                 <li>
-                  <span class="ok">✓</span> تفعيل كامل لجهاز واحد لمدة 365
-                  يوماً (يشمل تعدد المراحل)
+                  <span class="ok">✓</span> تفعيل كامل لجهاز واحد لمدة 365 يوماً
+                  (يشمل تعدد المراحل)
                 </li>
                 <li>
                   <span class="ok">✓</span> مفتاح ترخيص رقمي موقّع يعمل دون
@@ -889,8 +890,8 @@
 
               <ul class="plan-features">
                 <li>
-                  <span class="ok">✓</span> تفعيل حتى 3 أجهزة مختلفة داخل
-                  المجمع (مفتاح لكل جهاز)
+                  <span class="ok">✓</span> تفعيل حتى 3 أجهزة مختلفة داخل المجمع
+                  (مفتاح لكل جهاز)
                 </li>
                 <li>
                   <span class="ok">✓</span> جميع مميزات التوليد بالذكاء
@@ -1232,9 +1233,7 @@
           >
         </div>
         <div class="footer-meta">
-          <span
-            >إكزامكس Examix · موثّق لدى منصة العمل الحر: FL-175369540</span
-          >
+          <span>إكزامكس Examix · موثّق لدى منصة العمل الحر: FL-175369540</span>
           <span class="dot">•</span>
           <a href="privacy.html" class="footer-link">سياسة الخصوصية</a>
           <span class="dot">•</span>
