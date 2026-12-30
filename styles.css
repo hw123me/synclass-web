@@ -995,6 +995,82 @@ a {
 }
 
 /* ==========================================================================
+   الدليل السريع للاستخدام
+   ========================================================================== */
+.quick-guide-section {
+  background: var(--surface);
+  padding: 40px 0 0;
+}
+
+.quick-guide-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--primary-deep) 0%, var(--primary) 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(56, 228, 192, 0.28);
+  box-shadow: var(--shadow-md);
+}
+
+.quick-guide-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  flex: 1 1 460px;
+  min-width: 0;
+}
+
+.quick-guide-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(0, 168, 150, 0.18);
+  border: 1px solid rgba(56, 228, 192, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  flex-shrink: 0;
+}
+
+.quick-guide-text h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.quick-guide-text p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 620px;
+}
+
+.quick-guide-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .quick-guide-card {
+    padding: 22px 18px;
+  }
+
+  .quick-guide-content {
+    flex-direction: column;
+  }
+
+  .quick-guide-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
    دليل استيراد المعلمين من نظام نور
    ========================================================================== */
 .section-guide {
