@@ -1071,8 +1071,85 @@ a {
 }
 
 /* ==========================================================================
-   دليل استيراد المعلمين من نظام نور
+   دليل الاستخدام التفاعلي (التبويبات الموحدة)
    ========================================================================== */
+.section-guides {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.section-guides code {
+  background: var(--surface-variant);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  font-weight: 700;
+}
+
+.guide-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.guide-tab {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 11px 20px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--primary-dark);
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.guide-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.guide-tab.is-active {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(0, 168, 150, 0.25);
+}
+
+.guide-panel[hidden] {
+  display: none;
+}
+
+.guide-panel-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 560px) {
+  .guide-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .guide-tab {
+    padding: 10px 12px;
+    font-size: 0.86rem;
+  }
+
+  .guide-panel-card {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+}
 .section-guide {
   background: var(--surface);
   border-top: 1px solid var(--border);
@@ -1218,6 +1295,164 @@ a {
   font-size: 1.25rem;
   font-weight: 800;
   color: var(--primary-dark);
+}
+
+/* ==========================================================================
+   دليل قيود المعلمين والتفريغ
+   ========================================================================== */
+.section-constraints {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.constraints-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.constraint-card {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+
+.constraint-card-recommended {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4FFFC 100%);
+  border-color: var(--accent-light);
+  box-shadow: 0 14px 32px rgba(0, 168, 150, 0.10);
+}
+
+.constraint-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.constraint-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(27, 54, 93, 0.08), rgba(0, 168, 150, 0.16));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.constraint-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+}
+
+.constraint-head h3 {
+  margin: 2px 0 0;
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.constraint-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.metric-box strong {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accent-dark);
+  margin-bottom: 2px;
+}
+
+.metric-box span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.constraint-note {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(0, 168, 150, 0.10);
+  border: 1px solid rgba(0, 168, 150, 0.25);
+  font-size: 0.9rem;
+  color: var(--primary-dark);
+}
+
+.constraint-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.constraint-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.tag-pill {
+  flex-shrink: 0;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-top: 2px;
+}
+
+.tag-pill-neutral {
+  background: rgba(27, 54, 93, 0.10);
+  color: var(--primary);
+}
+
+.tag-pill-strict {
+  background: rgba(230, 57, 70, 0.12);
+  color: #B91C1C;
+}
+
+.tag-pill-soft {
+  background: rgba(0, 168, 150, 0.14);
+  color: var(--accent-dark);
+}
+
+.sub-bullets {
+  margin: 6px 0 0;
+  padding-inline-start: 18px;
+  display: grid;
+  gap: 3px;
+}
+
+.faq-inline-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 800;
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* ==========================================================================
@@ -1831,6 +2066,36 @@ a {
   box-shadow: 0 16px 32px rgba(22, 163, 74, 0.48);
 }
 
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 22px;
+  z-index: 40;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(16, 34, 60, 0.88);
+  color: #FFFFFF;
+  border: 1px solid rgba(56, 228, 192, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(16, 34, 60, 0.28);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+.back-to-top:hover {
+  transform: translateY(-2px);
+  background: var(--accent);
+}
+
 /* ==========================================================================
    التجاوب مع الشاشات المتوسطة والصغيرة
    ========================================================================== */
@@ -1865,6 +2130,7 @@ a {
   .features-grid,
   .screenshots-grid,
   .plans-grid,
+  .constraints-grid,
   .form-row {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1929,9 +2195,20 @@ a {
   .showcase-card,
   .plan-card,
   .madrasati-card,
+  .constraint-card,
   .whatsapp-builder {
     padding: 20px 16px;
     border-radius: 18px;
+  }
+
+  .constraint-metrics,
+  .constraint-list > li {
+    grid-template-columns: 1fr;
+  }
+
+  .constraint-list > li {
+    flex-direction: column;
+    gap: 6px;
   }
 
   .faq-question {

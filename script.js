@@ -244,4 +244,58 @@
       }
     });
   }
+
+  // 6. تبويبات دليل الاستخدام + دعم الروابط المباشرة
+  const guideTabs = document.querySelectorAll("[data-guide-tab]");
+  const guidePanels = document.querySelectorAll(".guide-panel");
+
+  function activateGuideTab(tabId) {
+    if (!tabId) return;
+    let matched = false;
+    guideTabs.forEach((tab) => {
+      const isMatch = tab.dataset.guideTab === tabId;
+      if (isMatch) matched = true;
+      tab.classList.toggle("is-active", isMatch);
+      tab.setAttribute("aria-selected", String(isMatch));
+    });
+    guidePanels.forEach((panel) => {
+      const isMatch = panel.id === tabId;
+      panel.classList.toggle("is-active", isMatch);
+      panel.hidden = !isMatch;
+    });
+    return matched;
+  }
+
+  if (guideTabs.length && guidePanels.length) {
+    guideTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        activateGuideTab(tab.dataset.guideTab);
+      });
+    });
+
+    const handleHashGuide = () => {
+      const hashId = window.location.hash.replace("#", "");
+      if (activateGuideTab(hashId)) {
+        const guidesSection = document.getElementById("guides");
+        if (guidesSection) {
+          guidesSection.scrollIntoView({ behavior: "smooth" });
+        }
+      }
+    };
+
+    window.addEventListener("hashchange", handleHashGuide);
+    if (window.location.hash) {
+      handleHashGuide();
+    }
+  }
+
+  // 7. زر العودة للأعلى
+  const backToTopBtn = document.getElementById("backToTop");
+  if (backToTopBtn) {
+    const toggleBackToTop = () => {
+      backToTopBtn.hidden = window.scrollY < 500;
+    };
+    window.addEventListener("scroll", toggleBackToTop, { passive: true });
+    toggleBackToTop();
+  }
 })();
